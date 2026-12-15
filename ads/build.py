@@ -13,7 +13,7 @@ body{width:1080px;height:%(h)dpx;font-family:'Cairo',sans-serif;direction:rtl;ba
 h1{font-weight:900;text-align:center;line-height:1.25;color:#3b2a1a}
 .acc{color:#a4502f}
 .hero{border-radius:28px;background-size:cover;background-position:center;box-shadow:0 14px 34px rgba(90,60,30,.18)}"""
-BADGES = '<div class="badges"><div class="badge">مشدودة<br>يدوي</div><div class="badge">توصيل<br>لكل مصر</div><div class="badge">جاهزة<br>للتعليق</div></div>'
+BADGES = '<div class="badges"><div class="badge">مشدودة<br>يدوي</div><div class="badge">شحن مجاني<br>لكل مصر</div><div class="badge">جاهزة<br>للتعليق</div></div>'
 def page(h, css, body):
     g = dict(h=h, bb=150 if h==1350 else 260, cb=50 if h==1350 else 150, ub=14 if h==1350 else 100)
     off = 0 if h==1350 else 150
@@ -31,7 +31,7 @@ def B(h):
     .pts{{position:absolute;top:{130+ih+110}px;left:70px;right:70px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}}
     .pt{{font-size:30px;font-weight:700;display:flex;align-items:center;gap:12px}} .pt i{{font-style:normal;background:#a4502f;color:#fff;border-radius:50%;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;font-size:22px}}
     """
-    return page(h, css, f'<div class="hero"></div><h1>بتتعمل <span class="acc">مخصوص ليك</span></h1><div class="pts">{li}</div>')
+    return page(h, css, f'<div class="hero"></div><h1>بتتعمل <span class="acc">مخصوص ليك</span></h1><div class="pts">{li}</div><div class="badges"><div class="badge" style="font-size:30px;padding:18px">🚚 شحن مجاني لكل مصر</div></div>')
 def C(h):
     ih = 640 if h==1350 else 960
     css = f""".pics{{position:absolute;top:240px;left:40px;right:40px;height:{ih}px;display:flex;gap:18px}}
