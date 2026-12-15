@@ -13,7 +13,7 @@ body{width:1080px;height:%(h)dpx;font-family:'Cairo',sans-serif;direction:rtl;ba
 h1{font-weight:900;text-align:center;line-height:1.25;color:#3b2a1a}
 .acc{color:#a4502f}
 .hero{border-radius:28px;background-size:cover;background-position:center;box-shadow:0 14px 34px rgba(90,60,30,.18)}"""
-BADGES = '<div class="badges"><div class="badge">عربون والباقي<br>عند الاستلام</div><div class="badge">توصيل<br>لكل مصر</div><div class="badge">'+L('+7,000')+'<br>أوردر</div></div>'
+BADGES = '<div class="badges"><div class="badge">مشدودة<br>يدوي</div><div class="badge">توصيل<br>لكل مصر</div><div class="badge">جاهزة<br>للتعليق</div></div>'
 def page(h, css, body):
     g = dict(h=h, bb=150 if h==1350 else 260, cb=50 if h==1350 else 150, ub=14 if h==1350 else 100)
     off = 0 if h==1350 else 150
