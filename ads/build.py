@@ -26,7 +26,7 @@ def B(h):
     ih = 640 if h==1350 else 900
     pts = ['قماش كانفاس قطن','برواز خشب عميق','مشدودة يدوي','جاهزة للتعليق']
     li = ''.join(f'<div class="pt"><i>✓</i>{p}</div>' for p in pts)
-    css = f""".hero{{position:absolute;top:130px;left:40px;right:40px;height:{ih}px;background-image:url('{SRC}/c23.png')}}
+    css = f""".hero{{position:absolute;top:130px;left:40px;right:40px;height:{ih}px;background-image:url('{SRC}/c23.png');background-position:center 12%}}
     h1{{position:absolute;top:{130+ih+24}px;left:40px;right:40px;font-size:52px}}
     .pts{{position:absolute;top:{130+ih+110}px;left:70px;right:70px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}}
     .pt{{font-size:30px;font-weight:700;display:flex;align-items:center;gap:12px}} .pt i{{font-style:normal;background:#a4502f;color:#fff;border-radius:50%;width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;font-size:22px}}
@@ -44,7 +44,7 @@ def C(h):
     return page(h, css, f'<h1>مش صور كمبيوتر… <span class="acc">دي حيطان عملاءنا</span></h1>{pics}<div class="q"><b>★★★★★</b> "حلو اوي تسلم ايديكم"<small>تقييم عميل حقيقي</small></div>{BADGES}')
 def D(h):
     ih = 720 if h==1350 else 1040
-    css = f".hero{{position:absolute;top:250px;left:40px;right:40px;height:{ih}px;background-image:url('{SRC}/c29.png')}} h1{{position:absolute;top:128px;left:40px;right:40px;font-size:56px}} .s{{position:absolute;top:{250+ih+22}px;left:60px;right:60px;text-align:center;font-size:30px;font-weight:700}}"
+    css = f".hero{{position:absolute;top:250px;left:40px;right:40px;height:{ih}px;background-image:url('{SRC}/c29.png');background-position:center top}} h1{{position:absolute;top:128px;left:40px;right:40px;font-size:56px}} .s{{position:absolute;top:{250+ih+22}px;left:60px;right:60px;text-align:center;font-size:30px;font-weight:700}}"
     return page(h, css, f'<h1>جرّبها على <span class="acc">حيطتك</span> قبل ما تطلب</h1><div class="hero"></div><div class="s">صوّر حيطتك على موقعنا وشوف اللوحة عليها</div>{BADGES}')
 for n, fn in dict(A_room=A, B_quality=B, C_customers=C, D_try=D).items():
     for h, t in ((1350,'4x5'),(1920,'9x16')): open(f'{OUT}/{n}_{t}.html','w').write(fn(h))
